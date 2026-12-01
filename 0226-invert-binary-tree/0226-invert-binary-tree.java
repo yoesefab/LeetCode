@@ -14,23 +14,17 @@
  * }
  */
 
-class Solution {
-    public void preorder(TreeNode root, List<Integer> list) {
-        if (root == null) return;
 
-        list.add(root.val);
-        TreeNode temp = root.left ; 
-        root.left = root.right ; 
+class Solution {
+    public TreeNode invertTree(TreeNode root) {
+        if (root == null) return null;
+
+        TreeNode temp = root.left;
+        root.left = root.right;
         root.right = temp;
 
-        preorder(root.left, list);
-        preorder(root.right, list);
-    }
-
-    public TreeNode invertTree(TreeNode root) {
-        List<Integer> list = new ArrayList<>();
-
-        preorder(root, list);
+        invertTree(root.left);
+        invertTree(root.right);
 
         return root;
     }

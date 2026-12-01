@@ -1,5 +1,5 @@
 # leetcode
-Leetcode - Competitive Programming - Problem Solving ÃÂ°ÃÂÃÂ§ÃÂ©ÃÂ°ÃÂÃÂ§ÃÂ .
+Leetcode - Competitive Programming - Problem Solving ÃÂÃÂ°ÃÂÃÂÃÂÃÂ§ÃÂÃÂ©ÃÂÃÂ°ÃÂÃÂÃÂÃÂ§ÃÂÃÂ .
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
@@ -42,12 +42,28 @@ Leetcode - Competitive Programming - Problem Solving ÃÂ°ÃÂÃÂ§Ã�
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/yoesefab/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-## KnuthâMorrisâPratt Algorithm
+## KnuthÃ¢ÂÂMorrisÃ¢ÂÂPratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/yoesefab/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-## BoyerâMoore String-Search Algorithm
+## BoyerÃ¢ÂÂMoore String-Search Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/yoesefab/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Stack
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/yoesefab/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/yoesefab/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/yoesefab/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/yoesefab/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
